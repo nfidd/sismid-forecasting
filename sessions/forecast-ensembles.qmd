@@ -446,7 +446,7 @@ What other scoring breakdowns might you want to look at?
 What do you think the scores are telling you?
 Which model do you think is best?
 
--   The `fourier_ar2` model appears to be the best performing ensemble model overall according to WIS, although both ensemble models have less bias.
+-   The `fourier_ar2` model appears to be the best performing model overall according to WIS, although both ensemble models have less bias.
 -   Often ensemble forecasts will be better than all individual models, but as this example shows, this is not always the case. It is often not the case when one model is substantially better than the others, so the ensemble gives too much weight to models that aren't that good.
 
 What other scoring breakdowns might you want to look at?
